@@ -350,9 +350,7 @@ Agenda:
 
 * remind students that ALL course content is found in the videos; if you are not watching and taking notes on the videos, you are missing the most important part of the course!
 * don't forget: you need to watch a whole movie (Contagion) for our next class session!
-* remind students about the [second-draft assignment](https://wood-lab.github.io/fish_406/assignments.html#Second_draft) due **Tuesday, 25 Nov**
-* big active day! We are going over the malaria life cycle, so make sure to take a look at it before class / if you miss class today!
-* use feedback you recieved on your drafts from classmates and/or Chelsea to improve your drafts for next Tuesday!
+* remind students about the [second-draft assignment](https://wood-lab.github.io/fish_406/assignments.html#Second_draft) due **Tuesday, 1 Dec**
 * in-class activities shown in class_22.ppt
 
 <br>
@@ -362,10 +360,10 @@ Agenda:
 Agenda:
 
 * remind students that ALL course content is found in the videos; if you are not watching and taking notes on the videos, you are missing the most important part of the course!
-* remind students about the [second-draft assignment](https://wood-lab.github.io/fish_406/assignments.html#Second_draft) due **tomorrow, Tuesday, 25 Nov**
-* tomorrow's **exam review lab** will be held in FISH 106 - please come with questions, especially ones about the [practice exam](https://wood-lab.github.io/fish_406/assignments.html#Exams)
-* next week: you will present your term project in the form of a poster, which is due **Monday (NOT TUESDAY), 1 Dec at 11:59pm**
-* next week: our final exam will be held **Friday, 5 Dec** during class time
+* remind students that Diana will lead Friday's lecture - only one video for that, but two papers to read
+* tell students that they will get TA and instructor feedback on their [second-draft assignment](https://wood-lab.github.io/fish_406/assignments.html#Second_draft) within one week
+* next week's **exam review lab** will be held in FISH 106 - please come with questions, especially ones about the [practice exam](https://wood-lab.github.io/fish_406/assignments.html#Exams)
+* next week: our final exam will be held **Friday, 11 Dec** during class time
 * in-class activities shown in class_23.ppt
 
 <br>
